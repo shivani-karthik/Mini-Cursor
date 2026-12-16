@@ -1,2 +1,3 @@
 google-genai
-
+tree-sitter
+tree-sitter-python
